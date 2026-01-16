@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="868.0" prefWidth="1572.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.plzz.AdminDashboard">
+
+    <children>
+        <!-- Background image -->
+        <ImageView fitHeight="1177.0" fitWidth="1901.0" pickOnBounds="true" preserveRatio="false">
+            <image>
+                <Image url="@../../../../../../../windows/wp5235369-circles-ultra-hd-wallpapers.jpg" />
+            </image>
+        </ImageView>
+
+        <!-- Sidebar -->
+        <VBox layoutX="463.0" layoutY="352.0" prefHeight="594.0" prefWidth="1030.0" spacing="20.0" style="-fx-background-color: #2C3E50; -fx-background-radius: 50;">
+            <children>
+                <!-- Admin Info -->
+                <VBox alignment="CENTER" prefHeight="200.0" spacing="10.0">
+                    <children>
+                        <ImageView fx:id="adminImageView" fitHeight="227.0" fitWidth="254.0" />
+                    </children>
+                </VBox>
+
+                <!-- Navigation Buttons with round styling -->
+                <Button fx:id="viewResultsButton" onAction="#handleViewResults" prefHeight="66.0" prefWidth="1031.0" style="-fx-background-color: #34495E; -fx-text-fill: white; -fx-background-radius: 50px;" text="View Results">
+                    <font>
+                        <Font name="Bodoni MT Bold" size="16.0" />
+                    </font>
+                </Button>
+                <Button fx:id="manageCandidatesButton" onAction="#handleManageCandidates" prefHeight="62.0" prefWidth="1132.0" style="-fx-background-color: #34495E; -fx-text-fill: white; -fx-background-radius: 50px;" text="Manage Candidates">
+                    <font>
+                        <Font name="Bodoni MT Bold" size="16.0" />
+                    </font>
+                </Button>
+                <Button fx:id="manageVotersButton" onAction="#handleManageVoters" prefHeight="63.0" prefWidth="1069.0" style="-fx-background-color: #34495E; -fx-text-fill: white; -fx-background-radius: 50px;" text="Manage Voters">
+                    <font>
+                        <Font name="Bodoni MT Bold" size="16.0" />
+                    </font>
+                </Button>
+                <Button fx:id="manageElectionsButton" onAction="#handleManageElections" prefHeight="66.0" prefWidth="1049.0" style="-fx-background-color: #34495E; -fx-text-fill: white; -fx-background-radius: 50px;" text="Manage Elections">
+                    <font>
+                        <Font name="Bodoni MT Bold" size="16.0" />
+                    </font>
+                </Button>
+            </children>
+        </VBox>
+
+        <!-- Main Title -->
+        <Label layoutX="877.0" layoutY="128.0" text="Admin Dashboard" textFill="WHITE">
+            <font>
+                <Font name="Bodoni MT Bold" size="36.0" />
+            </font>
+        </Label>
+
+        <!-- Icons -->
+        <ImageView fitHeight="62.0" fitWidth="70.0" layoutX="839.0" layoutY="602.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/results.png" />
+            </image>
+        </ImageView>
+
+        <ImageView fitHeight="62.0" fitWidth="71.0" layoutX="834.0" layoutY="683.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/image-removebg-preview%20(3).png" />
+            </image>
+        </ImageView>
+
+        <ImageView fitHeight="66.0" fitWidth="62.0" layoutX="830.0" layoutY="771.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/cand.png" />
+            </image>
+        </ImageView>
+
+        <ImageView fitHeight="106.0" fitWidth="192.0" layoutX="718.0" layoutY="834.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/box.png" />
+            </image>
+        </ImageView>
+
+        <Label layoutX="932.0" layoutY="211.0" text="Welcome!" textFill="WHITE">
+            <font>
+                <Font name="Bodoni MT Bold" size="32.0" />
+            </font>
+        </Label>
+
+        <Label fx:id="adminNameLabel" layoutX="932.0" layoutY="287.0" prefHeight="22.0" prefWidth="284.0" text="name" textFill="WHITE">
+            <font>
+                <Font name="Bodoni MT Bold" size="23.0" />
+            </font>
+        </Label>
+
+        <Button fx:id="homeButton" layoutX="201.0" layoutY="854.0" mnemonicParsing="false" onAction="#handleHomeButton" prefHeight="82.0" prefWidth="243.0" style="-fx-background-color: #34495E; -fx-background-radius: 50px;" text="           Home Page" textFill="#FFFFFF">
+            <font>
+                <Font name="Bodoni MT" size="18.0" />
+            </font>
+        </Button>
+
+        <ImageView fitHeight="75.0" fitWidth="74.0" layoutX="218.0" layoutY="858.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/home.png" />
+            </image>
+        </ImageView>
+    </children>
+</AnchorPane>

@@ -1,0 +1,12 @@
+Imran Khan,1111111111111,PTI,Bat,resources/images/candidates/symbol_1111111111111.png,resources/images/candidates/profile_1111111111111.jpg
+Nawaz Sharif,2222222222222,PMLN,Tiger,resources/images/candidates/symbol_2222222222222.png,resources/images/candidates/profile_2222222222222.jpeg
+Asif Ali Zardari,3333333333333,PPP,Arrow,resources/images/candidates/symbol_3333333333333.png,resources/images/candidates/profile_3333333333333.jpeg
+Molana Fazul ur Rehman,4444444444444,JUIF,Flag,resources/images/candidates/symbol_4444444444444.png,resources/images/candidates/profile_4444444444444.jpg
+Tahir ul Qadri,5555555555555,ANP,Bike,resources/images/candidates/symbol_5555555555555.png,resources/images/candidates/profile_5555555555555.jpg
+Jahangir Tareen,6666666666666,Independent,Book,resources/images/candidates/symbol_6666666666666.jpg,resources/images/candidates/profile_6666666666666.jpeg
+Pervaiz Khatak,7777777777777,Independent,Phone,resources/images/candidates/symbol_7777777777777.jpg,resources/images/candidates/profile_7777777777777.jpg
+Saad Rizvi,8888888888888,TLP,Crane,resources/images/candidates/symbol_8888888888888.jpg,resources/images/candidates/profile_8888888888888.jpg
+Mustafa Kamal,9999999999999,MQM,Kite,resources/images/candidates/symbol_9999999999999.jpeg,resources/images/candidates/profile_9999999999999.jpg
+Aimal Wali Khan,0000000000000,ANP,lantern,resources/images/candidates/symbol_0000000000000.png,resources/images/candidates/profile_0000000000000.jpg
+Hafiz Naeem,7685675435678,Jamat-e-Islami,Scale,resources/images/candidates/symbol_7685675435678.png,resources/images/candidates/profile_7685675435678.jpeg
+Shujjaat Hussain,4567435689078,PML-Q,Tractor,resources/images/candidates/symbol_4567435689078.png,resources/images/candidates/profile_4567435689078.jpeg

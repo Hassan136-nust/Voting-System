@@ -1,0 +1,62 @@
+
+Election Name: PM Selection
+Election Type: Federal
+Start Date: 2025-05-04
+End Date: 2025-05-06
+Open Voting: 2025-05-04
+Close Voting: 2025-05-06
+Rules: Cast your vote carefylly only one chance.
+Candidates:
+- Imran Khan
+- Nawaz Sharif
+- Asif Ali Zardari
+- Molana Fazul ur Rehman
+- Tahir ul Qadri
+- Jahangir Tareen
+- Pervaiz Khatak
+- Saad Rizvi
+- Mustafa Kamal
+- Aimal Wali Khan
+- Shujaat Hussain
+------
+Election Name: Chief Minister
+Election Type: Provincial
+Start Date: 2025-05-27
+End Date: 2025-05-28
+Open Voting: 2025-05-27
+Close Voting: 2025-05-28
+Rules: No
+Candidates:
+- Imran Khan
+- Nawaz Sharif
+- Asif Ali Zardari
+- Molana Fazul ur Rehman
+- Tahir ul Qadri
+- Jahangir Tareen
+- Pervaiz Khatak
+- Saad Rizvi
+- Mustafa Kamal
+- Aimal Wali Khan
+- Shujaat Hussain
+------
+Election Name: Prime Minister-Selection
+Election Type: Federal
+Start Date: 2025-06-04
+End Date: 2025-06-05
+Open Voting: 2025-06-04
+Close Voting: 2025-06-05
+Rules: None
+Candidates:
+- Imran Khan
+- Nawaz Sharif
+- Asif Ali Zardari
+- Molana Fazul ur Rehman
+- Tahir ul Qadri
+- Jahangir Tareen
+- Pervaiz Khatak
+- Saad Rizvi
+- Mustafa Kamal
+- Aimal Wali Khan
+- Hafiz Naeem
+- Shujjaat Hussain
+------

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="868.0" prefWidth="1572.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.plzz.VoterLogin">
+    <children>
+        <!-- Background Image -->
+        <ImageView fitHeight="1177.0" fitWidth="1901.0" layoutX="3.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../windows/wp5235369-circles-ultra-hd-wallpapers.jpg" />
+            </image>
+        </ImageView>
+
+        <!-- VBox replacing FlowPane -->
+        <VBox fx:id="mainVBox" alignment="CENTER" layoutX="616.0" layoutY="324.0" prefHeight="492.0" prefWidth="526.0" spacing="15.0" style="-fx-background-color: #FFFFFF40; -fx-background-radius: 50; -fx-padding: 30;">
+            <effect>
+                <DropShadow />
+            </effect>
+
+            <!-- Title -->
+            <Label fx:id="sloganLabel1" text="Voter Page" textFill="WHITE">
+                <font>
+                    <Font name="Bodoni MT Bold" size="32.0" />
+                </font>
+            </Label>
+
+            <!-- Full Name Field -->
+            <Label text="Full Name:" textFill="WHITE">
+                <font>
+                    <Font name="Bodoni MT" size="18.0" />
+                </font>
+            </Label>
+            <TextField fx:id="fullNameField" minHeight="-Infinity" prefHeight="38.0" prefWidth="467.0" promptText="Enter your full name" />
+
+            <!-- CNIC Field -->
+            <Label text="Enter CNIC:" textFill="WHITE">
+                <font>
+                    <Font name="Bodoni MT" size="19.0" />
+                </font>
+            </Label>
+            <TextField fx:id="cnicField" minHeight="-Infinity" prefHeight="37.0" prefWidth="470.0" promptText="13-digit CNIC" />
+
+            <!-- Captcha Code Label -->
+            <Label fx:id="captchaLabel" text="6709" textFill="WHITE">
+                <font>
+                    <Font name="Bodoni MT Bold" size="31.0" />
+                </font>
+            </Label>
+
+            <!-- Captcha Checkbox -->
+            <CheckBox fx:id="captchaCheckBox" prefHeight="25.0" prefWidth="113.0" text="I am not a robot" textFill="WHITE" />
+
+            <!-- Captcha TextField -->
+            <TextField fx:id="captchaField" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="47.0" prefWidth="150.0" promptText="Answer" />
+
+            <!-- Buttons -->
+            <HBox spacing="20">
+                <Button fx:id="loginButton" minHeight="-Infinity" prefHeight="49.0" prefWidth="182.0" style="-fx-background-color: #000000; -fx-background-radius: 30px;" text="Login" textFill="WHITE" />
+                <Button fx:id="backButton" layoutX="10.0" minHeight="-Infinity" prefHeight="48.0" prefWidth="198.0" style="-fx-background-color: #000000; -fx-background-radius: 30px;" text="Back to Main Menu" textFill="WHITE" />
+            </HBox>
+
+            <!-- Message Label -->
+            <Label fx:id="messageLabel" textFill="YELLOW">
+                <font>
+                    <Font size="14.0" />
+                </font>
+            </Label>
+        </VBox>
+
+        <!-- Logo Image -->
+        <ImageView fitHeight="157.0" fitWidth="156.0" layoutX="223.0" layoutY="100.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../../../../../voting/Vote-removebg-preview.png" />
+            </image>
+        </ImageView>
+
+        <!-- Slogan -->
+        <Label fx:id="sloganLabel" layoutX="694.0" layoutY="195.0" text="Your Voice, Your Power!" textFill="WHITE">
+            <font>
+                <Font name="Bodoni MT Bold" size="40.0" />
+            </font>
+        </Label>
+      <ProgressIndicator fx:id="progressIndicator" layoutX="1340.0" layoutY="495.0" minHeight="-Infinity" minWidth="-Infinity" prefHeight="105.0" prefWidth="114.0" />
+
+            <!-- Captcha Image -->
+         <ImageView fitHeight="62.0" fitWidth="150.0" layoutX="754.0" layoutY="580.0" pickOnBounds="true" preserveRatio="true">
+             <image>
+                 <Image url="@../../../../../../../voting/recap.png" />
+             </image>
+         </ImageView>
+    </children>
+</AnchorPane>

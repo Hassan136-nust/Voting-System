@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="resultsContainer" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.plzz.Results">
+   <children>
+      <ImageView fitHeight="1177.0" fitWidth="1901.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../abstract-geometric-white-and-gray-on-light-silver-gradient-background-modern-banner-design-illustration-free-vector.jpg" />
+         </image>
+      </ImageView>
+
+      <PieChart fx:id="pieChart" layoutX="754.0" layoutY="71.0" prefHeight="726.0" prefWidth="946.0" />
+      <VBox fx:id="results" layoutX="198.0" layoutY="229.0" prefHeight="754.0" prefWidth="589.0" />
+      <Label fx:id="electionNameLabel" layoutX="198.0" layoutY="152.0" prefHeight="43.0" prefWidth="407.0" text="Label">
+         <font>
+            <Font name="Bodoni MT Bold" size="34.0" />
+         </font>
+      </Label>
+      <Button fx:id="backButton" layoutX="195.0" layoutY="88.0" mnemonicParsing="false" onAction="#onBackButtonAction" prefHeight="47.0" prefWidth="134.0" style="-fx-background-color: #000000; -fx-background-radius: 20;" text="Back" textFill="WHITE">
+         <font>
+            <Font name="Bodoni MT Bold" size="16.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
